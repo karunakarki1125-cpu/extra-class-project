@@ -1,1 +1,14 @@
+:root {
+    --primary: #0284c7;
+    --secondary: #0f172a;
+    --background: #f8fafc;
+    --white: #ffffff;
+    --text: #1e293b;
 
+    --space-sm: 10px;
+    --space-md: 20px;
+    --space-lg: 40px;
+
+    --radius: 12px;
+    --font: Arial, sans-serif;
+}

@@ -1,26 +1,84 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Capstone Project</title>
 
-    <link rel="stylesheet" href="variables.css" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <h1>Page Title</h1>
-    </header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <main class="content">
-      <section></section>
-    </main>
+    <title>Travel Explorer</title>
 
-    <footer class="site-footer">
-      <p>Footer text</p>
-    </footer>
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="style.css">
 
-    <script src="script.js"></script>
-  </body>
+</head>
+
+<body>
+
+<nav>
+    <h2>Travel Explorer</h2>
+
+    <div>
+        <button onclick="showPage('home')">Home</button>
+        <button onclick="showPage('about')">About</button>
+        <button onclick="showPage('contact')">Contact</button>
+    </div>
+</nav>
+
+
+<section id="home" class="page">
+
+    <h1>Explore The World 🌍</h1>
+
+    <p>Discover beautiful destinations around the world.</p>
+
+    <button onclick="loadCountries()">
+        Load Destinations
+    </button>
+
+    <div id="countries"></div>
+
+</section>
+
+
+
+<section id="about" class="page hidden">
+
+    <h1>About Us</h1>
+
+    <p>
+        We provide amazing travel experiences.
+    </p>
+
+</section>
+
+
+
+<section id="contact" class="page hidden">
+
+    <h1>Contact Us</h1>
+
+
+    <form id="contactForm">
+
+        <input id="name" placeholder="Your Name">
+
+        <input id="email" placeholder="Your Email">
+
+        <textarea placeholder="Message"></textarea>
+
+        <button>
+            Submit
+        </button>
+
+    </form>
+
+    <p id="message"></p>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+
 </html>
